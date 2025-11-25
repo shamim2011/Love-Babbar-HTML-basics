@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complex Form</title>
+</head>
+<body>
+    <h2>Complex Form</h2>
+    <form action="https://Java.class">
+        
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <label for="username">Name:</label>
+            <input type="text"name="name"id="username"placeholder="Enter your name">
+
+            <label for="mailid">Email:</label>
+            <input type="text"name="gmail"id="mailid"placeholder="Enter your Email">
+
+            <label for="contact">Phone:</label>
+            <input type="tel"name="name"id="contact"placeholder="Enter your P.no">
+
+            <label for="Birth">Date of Birth:</label>
+            <input type="date"name="date"id="Birth"placeholder="Enter your D.O.B">
+
+            <label for="gender">Gender:</label>
+            <input type="radio"name="gender"id="gender">Male
+            <input type="radio"name="gender"id="gender">Female
+            <br><br>
+
+            <label for="place">Country:</label>
+            <!-- <input type="text"name="place"id="place"placeholder="Enter your"> -->
+            <select name="place" id="place">
+                <option value="country">country</option>
+                <option value="U.S">U.S</option>
+                <option value="INDIA">INDIA</option>
+                <option value="BANGLADESH">BANGLADESH</option>
+                <option value="NEPAL">NEPAL</option>
+                <option value="DUBAI">DUBAI</option>
+            </select><br>
+        
+        </fieldset><br>
+
+        <fieldset>
+            <legend><b>Address Details</b></legend>
+            <label for="street">Street</label>
+            <input type="text"name="address"id="address"placeholder="Enter your address">
+            <label for="location">City:</label>
+            <input type="text"name="place"id="location"placeholder="Enter your location">
+            <label for="state">State:</label>
+            <input type="text"name="state"id="state"placeholder="Enter your state">
+            <label for="code">Zip Code:</label>
+            <input type="tel"name="codeNumber"id="code"placeholder="Enter your code"><br>
+            
+        </fieldset><br>
+
+        <fieldset>
+            <legend><b> FeedBack </b></legend>
+            <label for="opinion">Comments:</label>
+            <textarea name="feedback" id="feedback" cols="30" rows="10" placeholder="Enter your opinion"></textarea>
+
+            <label for="dicision">I agree to terms to the service </label>
+            <input type="checkbox"name=""id="dicision"><br>
+        </fieldset><br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

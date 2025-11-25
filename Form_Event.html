@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Create a Form</title>
+</head>
+<body>
+    <form>
+        <h2>Event Registration</h2>
+        <label for="name">Name:</label><br>
+        <input type="text"id="name"><br><br>
+        <label for="mail">Email:</label><br>
+        <input type="text"id="mail"><br><br>
+        <label for="phone">Phone:</label><br>
+        <input type="tel"id="phone"><br><br>
+
+        <label for="occupationType">Occupation:</label><br>
+        <select name="" id="">
+            <option value="others">Others</option>
+            <option value="teacher">Teacher</option>
+            <option value="student">Student</option>
+            <option value="child">Child</option>
+        </select><br><br>
+
+        <fieldset >
+            <legend><b>Topic of Interest </b></legend>
+            <input type="checkbox" name="skill 1" id="skills">
+            <label for="skills">HTML:5</label>
+
+            <input type="checkbox" name="skill 1" id="skills">
+            <label for="skills">CSS</label>
+   
+            <input type="checkbox" name="skill 1" id="skills">
+            <label for="skills">JavaScript</label>
+        </fieldset><br><br>
+        
+        <label><b>Comments:</b></label><br>
+        <textarea name="" id="" cols="30" rows="10"placeholder="Enter your own comments"></textarea>
+        <input type="submit" name="Submit"value="Resister">
+    </form>
+</body>
+</html>

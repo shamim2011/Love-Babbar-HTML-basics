@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Form</title>
+</head>
+<body>
+    <form action="/https://java">
+        <h2>Job Application</h2>
+        <label for="name">Name : </label>
+        <input type="text"id="name"><br><br>
+
+        <label for="mail">Email : </label>
+        <input type="text"id="mail"><br><br>
+
+        <label for="phone">Phone : </label>
+        <input type="tel"id="phone"><br><br>
+
+        <label for="resume">Resume : </label>
+        <input type="file"id="resume"><br><br>
+
+        <label for="experience" >Experience(Years) : </label>
+        <input type="number"name="counter"id="experience"min="0" max="5"><br><br>
+
+        <fieldset style="background-color: aliceblue; color: red;">
+            <legend style="color: rgb(122, 235, 17);">Skills</legend>
+            <input type="checkbox" name="skill 1" id="skills">HTML:5
+          
+            <input type="checkbox" name="skill 1" id="skills">CSS
+
+            <input type="checkbox" name="skill 1" id="skills">JavaScript
+        </fieldset><br>
+        <fieldset>
+            <legend>Personalia:</legend>
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday"><br><br>
+            <input type="submit" value="Submit">
+           </fieldset>
+
+        <label for="Qualification">Highest Education:</label>
+        <select name="EducationType" id="EducationType">
+            <option value="qualification">Qualification</option>
+            <option value="qualification1">High School</option>
+            <option value="qualification2">College</option>
+            <option value="qualification3">University</option>
+        </select><br><br>
+
+        <!-- <legend>Availability:</legend>
+
+        <label for="Job Type">Full Time</label>
+        <input type="radio" name="jobtype" id="Job Type">
+        <label for="Job Type">Part Time</label>
+        <input type="radio"name="jobtype"id="Job Type">
+        <br> -->
+
+        <label for="Job Type">Availability:</label><br>
+        <input type="radio" name="jobtype1" id="Job Type">Part Time
+        <input type="radio" name="jobtype1" id="Job Type">Full Time
+        <br><br>
+
+        <label>Additional Comments:</label><br>
+        <textarea name="comment area" id="comment" cols="30" rows="10"placeholder="Enter your comment"></textarea>
+        <input type="submit" name="resitratin" id="resitratin">
+    </form>
+    
+
+</body>
+</html>
